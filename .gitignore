@@ -1,0 +1,12 @@
+# Ignore raw data files
+data/
+
+# Ignore the SQLite database
+db/
+
+# Ignore Python virtual environment
+venv/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
